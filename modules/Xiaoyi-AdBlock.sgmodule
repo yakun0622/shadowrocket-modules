@@ -1,0 +1,41 @@
+#!name=小蚁摄像机去广告
+#!desc=屏蔽小蚁摄像机广告SDK、竞价、素材及追踪域名，无需MITM。
+# Version: 1.0.0
+
+[Rule]
+# 优推广告
+DOMAIN-SUFFIX,gameley.com,REJECT
+
+# 百度广告
+DOMAIN,mobads.baidu.com,REJECT
+DOMAIN,mobads-logs.baidu.com,REJECT
+
+# 穿山甲广告
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.com,REJECT
+DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com,REJECT
+DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao.com,REJECT
+
+# 腾讯广告
+DOMAIN-SUFFIX,gdt.qq.com,REJECT
+DOMAIN,pgdt.ugdtimg.com,REJECT
+DOMAIN,adsmind.ugdtimg.com,REJECT
+
+# 其他广告平台
+DOMAIN-SUFFIX,yfanads.com,REJECT
+DOMAIN-SUFFIX,medproad.com,REJECT
+DOMAIN-SUFFIX,dmrtb.com,REJECT
+DOMAIN-SUFFIX,funlinkads.com,REJECT
+DOMAIN-SUFFIX,adwangmai.com,REJECT
+
+# 快手广告
+DOMAIN,p1-lm.adukwai.com,REJECT
+DOMAIN,v1-lm.adukwai.com,REJECT
+
+# 广告素材及追踪
+DOMAIN,creative.mergex.cn,REJECT
+DOMAIN,creative.bxsnews.com,REJECT
+DOMAIN,sdk-track.66mobi.com,REJECT
+DOMAIN,oss.cdn.adintl.cn,REJECT
+DOMAIN,v66-ad.ndcjl.com,REJECT
+DOMAIN,vista.divms.cn,REJECT
